@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>View Student</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h2>Student Details</h2>
+    <p><strong>ID:</strong> {{ student['id'] }}</p>
+    <p><strong>Name:</strong> {{ student['name'] }}</p>
+    <p><strong>Age:</strong> {{ student['age'] }}</p>
+    <p><strong>Grade:</strong> {{ student['grade'] }}</p>
+    <p><strong>Marks:</strong> {{ student['marks'] }}</p>
+    <a href="{{ url_for('index') }}">⬅ Back</a>
+</body>
+</html>

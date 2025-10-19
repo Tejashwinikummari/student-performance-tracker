@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Average Marks</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h2>📊 Class Average Marks</h2>
+    <p><strong>Average Marks:</strong> {{ "%.2f"|format(avg) }}</p>
+    <a href="{{ url_for('index') }}">⬅ Back</a>
+</body>
+</html>

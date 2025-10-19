@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Assign Grade</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h2>Assign Grade to {{ student['name'] }}</h2>
+    <form method="post">
+        <label>Grade:</label>
+        <input type="text" name="grade" value="{{ student['grade'] }}" required>
+        <button type="submit">Update Grade</button>
+    </form>
+    <a href="{{ url_for('index') }}">⬅ Back</a>
+</body>
+</html>
